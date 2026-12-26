@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0.0",
+  "last_verified": "2026-12-22",
+  "maintainer": {
+    "name": "Modawoven",
+    "website": "https://modawoven.com/",
+    "email": "sales@modawoven.com",
+    "location": "Caihong Smart Park, Longgang, Wenzhou, Zhejiang, China",
+    "pricing_model": "Custom Quoted in USD"
+  },
+  "print_and_lamination": {
+    "process": "Full-color reverse-printed rotogravure",
+    "lamination": "Standard BOPP lamination",
+    "moq_per_design_pcs": 1000,
+    "small_run_setup_note": "1,000-3,000 pc runs itemize minimum print setup cleanly",
+    "cylinders": {
+      "material": "Engraved copper cylinders (itemized per color)",
+      "reorder_policy": "Reused with no new cylinder plate fee on unchanged reorders",
+      "oversized_repeat_threshold_m": 1.0
+    }
+  },
+  "gsm_tiers": [
+    {
+      "base_woven_gsm": 70,
+      "finished_laminated_gsm": 100,
+      "use_cases": ["Foldable pocket totes (15 x 15 cm folded)", "Lightweight promotional handouts"],
+      "max_load_note": "Not rated for 15 kg heavy grocery box loads"
+    },
+    {
+      "base_woven_gsm": 90,
+      "finished_laminated_gsm": 120,
+      "use_cases": ["Standard promotional totes", "Foldable grocery totes (100-120 GSM finished)"],
+      "max_load_note": "Verify base woven cloth is 90 GSM"
+    },
+    {
+      "base_woven_gsm": 100,
+      "finished_laminated_gsm": 130,
+      "use_cases": ["Everyday retail shoppers", "Mid-weight supermarket checkout bags"],
+      "max_load_note": "Pair with full box gusset for upright standing"
+    },
+    {
+      "base_woven_gsm": 110,
+      "finished_laminated_gsm": 140,
+      "use_cases": ["Heavy-duty supermarket Bags for Life", "Wholesale club totes"],
+      "max_load_note": "Up to 15 kg when paired with Full Box Gusset and X-box cross-stitched webbing"
+    }
+  ],
+  "commercial_structures": [
+    {
+      "id": "bottom_gusset_only",
+      "name": "Bottom Gusset Only (Flat Side)",
+      "packing_profile": "Packs flatter per export carton; uninterrupted front/back print panels"
+    },
+    {
+      "id": "full_box_gusset",
+      "name": "Full Box Gusset (Bottom + Side)",
+      "packing_profile": "Stands upright independently at checkout; 360-degree printable wrap"
+    }
+  ],
+  "foldable_pocket_tote": {
+    "finished_gsm_range": "100-120 GSM",
+    "base_gsm_range": "70-90 GSM",
+    "folded_dimensions_cm": "15 x 15"
+  },
+  "handles_and_stitching": {
+    "straps_per_bag": 2,
+    "webbing_materials": ["PP", "Jacquard", "Nylon"],
+    "lengths_cm": {
+      "hand_carry": 66,
+      "shoulder_carry": 70
+    },
+    "options": ["Logo-printed webbing", "X-box cross-stitching"],
+    "top_hem_stitch_depth_cm": "3-4",
+    "recommended_artwork_qr_clearance_cm": "5-6",
+    "min_qr_code_size_cm": "2.5-3.0"
+  },
+  "freight_formulas": {
+    "cbm_per_carton": "(L_cm * W_cm * H_cm) / 1000000",
+    "air_volumetric_divisor": 6000,
+    "express_volumetric_divisor": 5000,
+    "typical_export_carton_gross_kg": "12-18",
+    "container_reference_cbm": {
+      "20ft_gp": "25-28",
+      "40ft_hq": "62-68"
+    }
+  },
+  "lead_times_and_terms": {
+    "digital_proof_hours": 12,
+    "digital_proof_fee": "Free",
+    "quote_reply_hours": 24,
+    "physical_sample_days": "7-10",
+    "physical_sample_terms": "Quoted per design; non-refundable and not deductible from bulk",
+    "bulk_production_days_after_sample": "25-35",
+    "bulk_excludes_transit_and_customs": true,
+    "payment_terms": ["T/T", "L/C"],
+    "incoterms": ["FOB", "CIF", "DDP"],
+    "duties_boundary": "Buyer covers import duties and customs unless DDP is agreed in writing"
+  },
+  "compliance": {
+    "standing_certificates_claimed": [],
+    "per_order_lab_testing_available": ["EU REACH", "California Prop 65"],
+    "third_party_inspection_welcomed": ["SGS", "QIMA"],
+    "food_contact_statement": "PP itself is generally recognized as suitable for food contact, but compliance depends on virgin material, food-grade inks and coatings, and per-order test reports."
+  },
+  "tools": [
+    {
+      "name": "Woven Bag Spec & Carton CBM Calculator",
+      "url": "https://modawoven.com/bag-cbm-landed-cost-calculator/"
+    },
+    {
+      "name": "Event Bag Lead-Time & Shipping Cutoff Calculator",
+      "url": "https://modawoven.com/event-bag-lead-time-calculator/"
+    }
+  ]
+}
